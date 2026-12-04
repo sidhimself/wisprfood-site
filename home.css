@@ -728,3 +728,13 @@ h1 em, h2 em { font-family: 'Fraunces', Georgia, serif; font-style: italic; font
 
 /* The shop logos drift the other way from the week's dishes above them (4 Dec, Sid). */
 .marquee .logos { animation-direction: reverse; }
+
+/* Proof pill (4 Dec): "Loved by home cooks in 12 countries · ★ 5.0 on the App Store" (real: App Store US). */
+.hero-c .proof-text { display: inline-flex; flex-wrap: wrap; justify-content: center; column-gap: 5px; row-gap: 1px; }
+.hero-c .proof-rating { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.hero-c .proof-rating b { font-weight: 700; }
+.hero-c .proof .star { width: 15px; height: 15px; fill: #F5B301; color: #F5B301; flex: none; }
+@media (max-width: 520px) {
+  .hero-c .proof { white-space: normal; border-radius: 22px; text-align: center; max-width: 100%; }
+  .hero-c .proof .star { width: 13px; height: 13px; }
+}
