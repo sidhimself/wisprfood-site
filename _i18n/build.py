@@ -9,10 +9,11 @@ SITE = 'https://wisprfood.com'
 LANGS = {  # code: (og locale, apple badge locale)
     'es': ('es_ES', 'es-es'), 'fr': ('fr_FR', 'fr-fr'), 'de': ('de_DE', 'de-de'),
     'da': ('da_DK', 'da-dk'), 'pl': ('pl_PL', 'pl-pl'),
+    'pt': ('pt_BR', 'pt-br'), 'it': ('it_IT', 'it-it'), 'nl': ('nl_NL', 'nl-nl'),
 }
 ALL = ['en'] + list(LANGS)
 BRANDS = {'WisprFood', 'App Store', 'Google Play', 'ALDI', 'Walmart', 'Aldi', 'Lidl', 'Tesco', 'Carrefour',
-          'Pollo al chilindrón', 'Cacio e pepe', 'Chorizo', '© 2026 Kesitics Studios · WisprFood', 'FAQ'}
+          'Pollo al chilindrón', 'Cacio e pepe', 'Chorizo', '© 2026 Kesitics Studios · WisprFood', 'FAQ', 'Português', 'Italiano', 'Nederlands'}
 
 def url_for(code): return SITE + ('/' if code == 'en' else f'/{code}/')
 
@@ -94,7 +95,7 @@ def write_sitemap():
     p = os.path.join(ROOT, 'sitemap.xml')
     s = open(p).read()
     alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{url_for(c)}"/>' for c in ALL)
-    s = re.sub(r'\s*<url><loc>https://wisprfood.com/(es|fr|de|da|pl)/</loc>.*?</url>', '', s, flags=re.S)
+    s = re.sub(r'\s*<url><loc>https://wisprfood.com/(es|fr|de|da|pl|pt|it|nl)/</loc>.*?</url>', '', s, flags=re.S)
     s = s.replace('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
                   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">')
     s = s.replace('xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:xhtml="http://www.w3.org/1999/xhtml"', 'xmlns:xhtml="http://www.w3.org/1999/xhtml"')

@@ -194,7 +194,8 @@ if __name__ == '__main__':
     for n, code in enumerate(LANGS):
         jp = os.path.join(ROOT, '_i18n', f'{code}.json')
         T = json.load(open(jp))
-        for k, v in PAGE_T.items(): T[k] = v[n]
+        for k, v in PAGE_T.items():
+            if n < len(v): T[k] = v[n]
         json.dump(T, open(jp, 'w'), ensure_ascii=False, indent=1, sort_keys=True)
     for slug, title, desc, chip, h1, lead, secs in PAGES:
         en = lang_menu(build_english(src, slug, title, desc, chip, h1, lead, secs), slug)
