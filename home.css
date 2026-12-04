@@ -743,3 +743,29 @@ h1 em, h2 em { font-family: 'Fraunces', Georgia, serif; font-style: italic; font
 .list-card li .ing { width: 36px; height: 36px; border-radius: 10px; background: var(--paper); object-fit: contain; padding: 2px; flex: none; transition: opacity .3s; }
 .list-card li.done .ing { opacity: .45; }
 @media (max-width: 520px) { .list-card li .ing { width: 32px; height: 32px; } }
+
+/* Phone hero, tidied (4 Dec, Sid's iPhone screenshot): a deliberate two-line badge, a smaller headline,
+   a calmer lead, smaller store badges. */
+@media (max-width: 600px) {
+  .hero-c { padding: 18px 0 26px; }
+  .hero-c .proof { white-space: normal; border-radius: 18px; padding: 7px 14px 7px 8px; gap: 10px; text-align: left; font-size: 12.5px; line-height: 1.3; max-width: 100%; }
+  .hero-c .faces img { width: 30px; height: 30px; }
+  .hero-c .faces img:nth-child(3) { display: none; }
+  .hero-c .proof-text { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; row-gap: 1px; }
+  .hero-c .proof-text > span:first-child { font-weight: 600; }
+  .hero-c .proof-rating { color: var(--muted); }
+  .hero-c .proof-rating b { font-weight: 700; color: var(--deep); }
+  .hero-c h1 { margin-top: 18px; font-size: 34px; line-height: 1.08; }
+  .hero-c h1 > span:not(.meet), .hero-c h1 > em { font-size: .8em; }
+  .hero-c .lead { font-size: 15.5px; line-height: 1.5; margin-top: 14px; }
+  .hero-c .cta-row { margin-top: 22px; width: 100%; }
+  .hero-c .cta-row .btn { width: auto; min-width: 230px; }
+  .hero-c .hero-badges { margin-top: 14px; gap: 10px; }
+  .hero-c .hero-badges img.apple { height: 40px; }
+  .hero-c .hero-badges .soon-badge { height: 40px; padding: 0 12px 0 11px; }
+  .hero-c .hero-badges .soon-badge b { font-size: 14px; }
+  .hero-c .hero-badges .soon-badge small { font-size: 9px; }
+  .hero-c .hero-copy .fine { font-size: 12px; margin-top: 12px; }
+}
+.hero-c .proof .dot { margin: 0 1px; }
+@media (max-width: 600px) { .hero-c .proof .dot { display: none; } }
