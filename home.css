@@ -771,3 +771,14 @@ h1 em, h2 em { font-family: 'Fraunces', Georgia, serif; font-style: italic; font
 @media (max-width: 600px) { .hero-c .proof .dot { display: none; } }
 .hero-c a.proof-rating { color: inherit; text-decoration: none; }
 .hero-c a.proof-rating:hover b { text-decoration: underline; text-underline-offset: 2px; }
+
+/* Phones (4 Dec, Sid): in each two-column section the title comes first, then the picture, then the
+   explanation, ticks and button. The text column dissolves into the section so its parts can be ordered. */
+@media (max-width: 899px) {
+  .split { display: flex; flex-direction: column; gap: 0; align-items: stretch; }
+  .split > div:not([class]) { display: contents; }
+  .split > div:not([class]) > * { order: 3; }
+  .split > div:not([class]) > .eyebrow, .split > div:not([class]) > h2 { order: 1; }
+  .split > figure { order: 2; margin: 22px auto 6px; }
+  .split > div:not([class]) > .sub { margin-top: 16px; }
+}
