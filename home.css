@@ -725,3 +725,6 @@ h1 em, h2 em { font-family: 'Fraunces', Georgia, serif; font-style: italic; font
   .hero-c .faces img { width: 24px; height: 24px; }
   .hero-c .faces img:nth-child(3) { display: none; }
 }
+
+/* The shop logos drift the other way from the week's dishes above them (4 Dec, Sid). */
+.marquee .logos { animation-direction: reverse; }
