@@ -544,5 +544,15 @@
  "recipes match you": "recetas encajan contigo",
  "recipes to start with": "recetas para empezar",
  "sorted by aisle": "ordenada por pasillos",
- "whenever you like": "cuando quieras"
+ "whenever you like": "cuando quieras",
+ "COMING SOON": "PRÓXIMAMENTE",
+ "Your week, cooked and delivered": "Tu semana, cocinada y a domicilio",
+ "About %@ a meal. Join the waitlist": "Unos %@ por comida. Apúntate a la lista de espera",
+ "You're on the waitlist": "Estás en la lista de espera",
+ "Nothing to pay. If we launch cooked meals where you live, you'll hear it from us first.": "No tienes que pagar nada. Si lanzamos comidas cocinadas donde vives, serás de los primeros en saberlo.",
+ "We're thinking of cooking the meals in your plan and bringing them to your door, ready to heat. It's not available yet.": "Estamos pensando en cocinar las comidas de tu plan y llevártelas a casa, listas para calentar. Todavía no está disponible.",
+ "How many meals a week would you want?": "¿Cuántas comidas a la semana querrías?",
+ "About %@ a meal, per person. Nothing to pay now.": "Unos %@ por comida y persona. No pagas nada ahora.",
+ "Join the waitlist": "Apuntarme a la lista de espera",
+ "Not for me": "No es para mí"
 }

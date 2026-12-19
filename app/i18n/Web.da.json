@@ -544,5 +544,15 @@
  "recipes match you": "opskrifter passer til dig",
  "recipes to start with": "opskrifter at starte med",
  "sorted by aisle": "sorteret efter afdeling",
- "whenever you like": "når du vil"
+ "whenever you like": "når du vil",
+ "COMING SOON": "KOMMER SNART",
+ "Your week, cooked and delivered": "Din uge, lavet og leveret",
+ "About %@ a meal. Join the waitlist": "Omkring %@ pr. måltid. Skriv dig på ventelisten",
+ "You're on the waitlist": "Du er på ventelisten",
+ "Nothing to pay. If we launch cooked meals where you live, you'll hear it from us first.": "Der er intet at betale. Hvis vi lancerer færdiglavede måltider, hvor du bor, hører du det først fra os.",
+ "We're thinking of cooking the meals in your plan and bringing them to your door, ready to heat. It's not available yet.": "Vi overvejer at lave måltiderne i din plan og bringe dem til din dør, klar til at varme. Det findes ikke endnu.",
+ "How many meals a week would you want?": "Hvor mange måltider om ugen vil du have?",
+ "About %@ a meal, per person. Nothing to pay now.": "Omkring %@ pr. måltid pr. person. Intet at betale nu.",
+ "Join the waitlist": "Skriv mig på ventelisten",
+ "Not for me": "Ikke noget for mig"
 }
