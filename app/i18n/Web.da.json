@@ -554,5 +554,7 @@
  "How many meals a week would you want?": "Hvor mange måltider om ugen vil du have?",
  "About %@ a meal, per person. Nothing to pay now.": "Omkring %@ pr. måltid pr. person. Intet at betale nu.",
  "Join the waitlist": "Skriv mig på ventelisten",
- "Not for me": "Ikke noget for mig"
+ "Not for me": "Ikke noget for mig",
+ "Nothing to pay now. Join the waitlist": "Intet at betale nu. Skriv dig på ventelisten",
+ "Nothing to pay now.": "Intet at betale nu."
 }

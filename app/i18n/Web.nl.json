@@ -554,5 +554,7 @@
  "How many meals a week would you want?": "Hoeveel maaltijden per week zou je willen?",
  "About %@ a meal, per person. Nothing to pay now.": "Ongeveer %@ per maaltijd, per persoon. Je betaalt nu niets.",
  "Join the waitlist": "Zet me op de wachtlijst",
- "Not for me": "Niets voor mij"
+ "Not for me": "Niets voor mij",
+ "Nothing to pay now. Join the waitlist": "Nu niets te betalen. Zet je op de wachtlijst",
+ "Nothing to pay now.": "Nu niets te betalen."
 }

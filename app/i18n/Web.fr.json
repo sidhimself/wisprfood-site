@@ -554,5 +554,7 @@
  "How many meals a week would you want?": "Combien de repas par semaine voudrais-tu ?",
  "About %@ a meal, per person. Nothing to pay now.": "Environ %@ le repas, par personne. Rien à payer maintenant.",
  "Join the waitlist": "Rejoindre la liste d'attente",
- "Not for me": "Pas pour moi"
+ "Not for me": "Pas pour moi",
+ "Nothing to pay now. Join the waitlist": "Rien à payer maintenant. Inscris-toi sur la liste d'attente",
+ "Nothing to pay now.": "Rien à payer maintenant."
 }
