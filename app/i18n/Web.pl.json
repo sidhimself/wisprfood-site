@@ -580,5 +580,9 @@
  "Join the waitlist": "Zapisz mnie na listę",
  "Not for me": "Nie dla mnie",
  "Nothing to pay now. Join the waitlist": "Teraz nic nie płacisz. Zapisz się na listę oczekujących",
- "Nothing to pay now.": "Teraz nic nie płacisz."
+ "Nothing to pay now.": "Teraz nic nie płacisz.",
+ "Weekly": "Tygodniowo",
+ "per week": "tygodniowo",
+ "Subscribe weekly": "Subskrybuj tygodniowo",
+ "%@ billed weekly. Cancel anytime.": "%@ płatne co tydzień. Anuluj w dowolnym momencie."
 }

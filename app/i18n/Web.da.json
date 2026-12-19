@@ -556,5 +556,9 @@
  "Join the waitlist": "Skriv mig på ventelisten",
  "Not for me": "Ikke noget for mig",
  "Nothing to pay now. Join the waitlist": "Intet at betale nu. Skriv dig på ventelisten",
- "Nothing to pay now.": "Intet at betale nu."
+ "Nothing to pay now.": "Intet at betale nu.",
+ "Weekly": "Ugentlig",
+ "per week": "om ugen",
+ "Subscribe weekly": "Abonnér ugentligt",
+ "%@ billed weekly. Cancel anytime.": "%@ betales ugentligt. Opsig når som helst."
 }

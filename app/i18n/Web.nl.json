@@ -556,5 +556,9 @@
  "Join the waitlist": "Zet me op de wachtlijst",
  "Not for me": "Niets voor mij",
  "Nothing to pay now. Join the waitlist": "Nu niets te betalen. Zet je op de wachtlijst",
- "Nothing to pay now.": "Nu niets te betalen."
+ "Nothing to pay now.": "Nu niets te betalen.",
+ "Weekly": "Wekelijks",
+ "per week": "per week",
+ "Subscribe weekly": "Wekelijks abonneren",
+ "%@ billed weekly. Cancel anytime.": "%@ per week gefactureerd. Altijd opzegbaar."
 }
