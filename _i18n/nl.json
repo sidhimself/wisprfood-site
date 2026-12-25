@@ -154,7 +154,6 @@
  "Italian · 25 min": "Italiaans · 25 min",
  "Jessica": "Jessica",
  "Kid's portion": "Kinderportie",
- "Know what's for dinner": "Weet wat je eet",
  "Know what's for dinner all week. WisprFood plans your household's meals and prices them at your own supermarket, with one grocery list for the week.": "Weet de hele week wat je eet. WisprFood plant de maaltijden van je huishouden en berekent de prijzen bij je eigen supermarkt, met één boodschappenlijst voor de week.",
  "Kroger": "Kroger",
  "L": "L",
@@ -274,7 +273,6 @@
  "Take a photo of what's inside and get a dinner from what you already have.": "Maak een foto van wat erin ligt en krijg een avondmaaltijd met wat je al hebt.",
  "Target": "Target",
  "Tell WisprFood who's eating and it plans around all of them, without cooking three different dinners.": "Vertel WisprFood wie er mee-eet en het plant voor iedereen, zonder dat je drie verschillende maaltijden kookt.",
- "Tell WisprFood who's eating and where you shop. You get every meal for the days you cook, priced at your supermarket, plus one grocery list sorted by aisle. Setting it up takes about two minutes.": "Vertel WisprFood wie er mee-eet en waar je boodschappen doet. Je krijgt elke maaltijd voor de dagen dat je kookt, met de prijzen van jouw supermarkt, plus één boodschappenlijst gesorteerd per afdeling. Instellen duurt ongeveer twee minuten.",
  "Tell WisprFood who's eating, where you shop and your budget. It plans every meal, prices it at your supermarket and writes one grocery list.": "Vertel WisprFood wie er mee-eet, waar je boodschappen doet en wat je budget is. Het plant elke maaltijd, berekent de prijs bij jouw supermarkt en maakt één boodschappenlijst.",
  "Tell us about your table": "Vertel wie er aan tafel zit",
  "Tell us who's eating": "Vertel ons wie er mee-eet",
@@ -346,7 +344,6 @@
  "Your week, planned in": "Je week, gepland in",
  "again.": "Nooit meer.",
  "all cook-tested.": "allemaal getest in de keuken.",
- "all week.": "de hele week.",
  "and the list updates on its own.": "en de lijst past zich vanzelf aan.",
  "answered.": "beantwoord.",
  "anything on sale at your shop this week is tagged.": "alles wat deze week in de aanbieding is bij je supermarkt, krijgt een label.",
@@ -367,5 +364,8 @@
  "three steps.": "drie stappen.",
  "with whoever does the shopping.": "met wie de boodschappen doet.",
  "4.7 from our users": "4,7 volgens onze gebruikers",
- "What our users told us": "Wat onze gebruikers ons vertelden"
+ "What our users told us": "Wat onze gebruikers ons vertelden",
+ "Dinner all week,": "Avondeten voor de hele week,",
+ "priced at your shop.": "geprijsd bij jouw winkel.",
+ "Say who's eating, what you want to spend and where you shop. You get a dinner for every day you cook, each priced at your supermarket, and one grocery list.": "Vertel wie er mee-eet, wat je wilt uitgeven en waar je boodschappen doet. Je krijgt een avondmaal voor elke dag dat je kookt, elk met de prijs van jouw supermarkt, en één boodschappenlijst."
 }

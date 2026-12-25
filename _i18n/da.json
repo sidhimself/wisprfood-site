@@ -154,7 +154,6 @@
  "Italian · 25 min": "Italiensk · 25 min",
  "Jessica": "Jessica",
  "Kid's portion": "Børneportion",
- "Know what's for dinner": "Du ved, hvad der er til aftensmad",
  "Know what's for dinner all week. WisprFood plans your household's meals and prices them at your own supermarket, with one grocery list for the week.": "Du ved, hvad der er til aftensmad hele ugen. WisprFood planlægger din husstands måltider og prissætter dem i dit eget supermarked, med én indkøbsliste til hele ugen.",
  "Kroger": "Kroger",
  "L": "L",
@@ -274,7 +273,6 @@
  "Take a photo of what's inside and get a dinner from what you already have.": "Tag et billede af indholdet, og få en aftensmad af det, du allerede har.",
  "Target": "Target",
  "Tell WisprFood who's eating and it plans around all of them, without cooking three different dinners.": "Fortæl WisprFood, hvem der spiser med, så planlægger den til alle – uden at du skal lave tre forskellige retter.",
- "Tell WisprFood who's eating and where you shop. You get every meal for the days you cook, priced at your supermarket, plus one grocery list sorted by aisle. Setting it up takes about two minutes.": "Fortæl WisprFood, hvem der spiser med, og hvor du handler. Du får hvert måltid til de dage, du laver mad, prissat i dit supermarked, og én indkøbsliste sorteret efter afdeling. Det tager cirka to minutter at sætte op.",
  "Tell WisprFood who's eating, where you shop and your budget. It plans every meal, prices it at your supermarket and writes one grocery list.": "Fortæl WisprFood, hvem der spiser med, hvor du handler, og dit budget. Den planlægger hvert måltid, prissætter det i dit supermarked og skriver én indkøbsliste.",
  "Tell us about your table": "Fortæl os om dit bord",
  "Tell us who's eating": "Fortæl os, hvem der spiser med",
@@ -346,7 +344,6 @@
  "Your week, planned in": "Din uge, planlagt i",
  "again.": "være til aftensmad.",
  "all cook-tested.": "alle testet i køkkenet.",
- "all week.": "hele ugen.",
  "and the list updates on its own.": "og listen opdaterer sig selv.",
  "answered.": "besvaret.",
  "anything on sale at your shop this week is tagged.": "det, der er på tilbud i din butik i denne uge, er markeret.",
@@ -367,5 +364,8 @@
  "three steps.": "tre trin.",
  "with whoever does the shopping.": "med den, der handler.",
  "4.7 from our users": "4,7 fra vores brugere",
- "What our users told us": "Hvad vores brugere sagde til os"
+ "What our users told us": "Hvad vores brugere sagde til os",
+ "Dinner all week,": "Aftensmad til hele ugen,",
+ "priced at your shop.": "til priserne i din butik.",
+ "Say who's eating, what you want to spend and where you shop. You get a dinner for every day you cook, each priced at your supermarket, and one grocery list.": "Fortæl, hvem der spiser med, hvad du vil bruge, og hvor du handler. Du får aftensmad til hver dag, du laver mad, prissat i dit supermarked, og én samlet indkøbsliste."
 }

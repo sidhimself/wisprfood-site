@@ -154,7 +154,6 @@
  "Italian · 25 min": "Italienne · 25 min",
  "Jessica": "Jessica",
  "Kid's portion": "Portion enfant",
- "Know what's for dinner": "Tu sais ce qu’on mange",
  "Know what's for dinner all week. WisprFood plans your household's meals and prices them at your own supermarket, with one grocery list for the week.": "Tu sais ce qu’on mange toute la semaine. WisprFood planifie les repas de ton foyer et les chiffre dans ton propre supermarché, avec une seule liste de courses pour la semaine.",
  "Kroger": "Kroger",
  "L": "L",
@@ -274,7 +273,6 @@
  "Take a photo of what's inside and get a dinner from what you already have.": "Prends en photo ce qu’il y a dedans et obtiens un dîner avec ce que tu as déjà.",
  "Target": "Target",
  "Tell WisprFood who's eating and it plans around all of them, without cooking three different dinners.": "Dis à WisprFood qui mange et il planifie pour tout le monde, sans cuisiner trois dîners différents.",
- "Tell WisprFood who's eating and where you shop. You get every meal for the days you cook, priced at your supermarket, plus one grocery list sorted by aisle. Setting it up takes about two minutes.": "Dis à WisprFood qui mange et où tu fais tes courses. Tu reçois chaque repas des jours où tu cuisines, aux prix de ton supermarché, et une seule liste de courses triée par rayon. La configuration prend environ deux minutes.",
  "Tell WisprFood who's eating, where you shop and your budget. It plans every meal, prices it at your supermarket and writes one grocery list.": "Dis à WisprFood qui mange, où tu fais tes courses et ton budget. Il planifie chaque repas, le chiffre aux prix de ton supermarché et écrit une seule liste de courses.",
  "Tell us about your table": "Parle-nous de ta tablée",
  "Tell us who's eating": "Dis-nous qui mange",
@@ -346,7 +344,6 @@
  "Your week, planned in": "Ta semaine, planifiée en",
  "again.": "pour de bon.",
  "all cook-tested.": "toutes testées en cuisine.",
- "all week.": "toute la semaine.",
  "and the list updates on its own.": "et la liste se met à jour toute seule.",
  "answered.": "nos réponses.",
  "anything on sale at your shop this week is tagged.": "ce qui est en promo cette semaine dans ton magasin est signalé.",
@@ -367,5 +364,8 @@
  "three steps.": "trois étapes.",
  "with whoever does the shopping.": "avec celui ou celle qui fait les courses.",
  "4.7 from our users": "4,7 selon nos utilisateurs",
- "What our users told us": "Ce que nos utilisateurs nous ont dit"
+ "What our users told us": "Ce que nos utilisateurs nous ont dit",
+ "Dinner all week,": "Le dîner de toute la semaine,",
+ "priced at your shop.": "au prix de ton magasin.",
+ "Say who's eating, what you want to spend and where you shop. You get a dinner for every day you cook, each priced at your supermarket, and one grocery list.": "Dis qui mange, combien tu veux dépenser et où tu fais tes courses. Tu reçois un dîner pour chaque jour où tu cuisines, chacun au prix de ton supermarché, et une seule liste de courses."
 }

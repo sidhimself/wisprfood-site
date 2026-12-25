@@ -154,7 +154,6 @@
  "Italian · 25 min": "Włoska · 25 min",
  "Jessica": "Jessica",
  "Kid's portion": "Porcja dziecięca",
- "Know what's for dinner": "Wiesz, co na obiad",
  "Know what's for dinner all week. WisprFood plans your household's meals and prices them at your own supermarket, with one grocery list for the week.": "Wiesz, co na obiad przez cały tydzień. WisprFood planuje posiłki dla twojego domu i wycenia je w twoim supermarkecie, z jedną listą zakupów na cały tydzień.",
  "Kroger": "Kroger",
  "L": "L",
@@ -274,7 +273,6 @@
  "Take a photo of what's inside and get a dinner from what you already have.": "Zrób zdjęcie zawartości i dostań kolację z tego, co już masz.",
  "Target": "Target",
  "Tell WisprFood who's eating and it plans around all of them, without cooking three different dinners.": "Powiedz WisprFood, kto je, a zaplanuje dla wszystkich, bez gotowania trzech różnych kolacji.",
- "Tell WisprFood who's eating and where you shop. You get every meal for the days you cook, priced at your supermarket, plus one grocery list sorted by aisle. Setting it up takes about two minutes.": "Powiedz WisprFood, kto je i gdzie robisz zakupy. Dostajesz każdy posiłek na dni, w które gotujesz, z cenami z twojego supermarketu, i jedną listę zakupów według działów. Ustawienie zajmuje około dwóch minut.",
  "Tell WisprFood who's eating, where you shop and your budget. It plans every meal, prices it at your supermarket and writes one grocery list.": "Powiedz WisprFood, kto je, gdzie robisz zakupy i jaki masz budżet. Zaplanuje każdy posiłek, wyceni go w twoim sklepie i napisze jedną listę zakupów.",
  "Tell us about your table": "Opowiedz nam o swoim stole",
  "Tell us who's eating": "Powiedz nam, kto je",
@@ -346,7 +344,6 @@
  "Your week, planned in": "Twój tydzień w",
  "again.": "na obiad.",
  "all cook-tested.": "wszystkie sprawdzone w kuchni.",
- "all week.": "przez cały tydzień.",
  "and the list updates on its own.": "a lista sama się zaktualizuje.",
  "answered.": "i odpowiedzi.",
  "anything on sale at your shop this week is tagged.": "wszystko, co w tym tygodniu jest w promocji w twoim sklepie, jest oznaczone.",
@@ -367,5 +364,8 @@
  "three steps.": "trzech krokach.",
  "with whoever does the shopping.": "osobie, która robi zakupy.",
  "4.7 from our users": "4,7 od naszych użytkowników",
- "What our users told us": "Co powiedzieli nam użytkownicy"
+ "What our users told us": "Co powiedzieli nam użytkownicy",
+ "Dinner all week,": "Obiady na cały tydzień,",
+ "priced at your shop.": "w cenach z twojego sklepu.",
+ "Say who's eating, what you want to spend and where you shop. You get a dinner for every day you cook, each priced at your supermarket, and one grocery list.": "Powiedz, kto je, ile chcesz wydać i gdzie robisz zakupy. Dostajesz obiad na każdy dzień, w którym gotujesz, każdy w cenach z twojego sklepu, i jedną listę zakupów."
 }

@@ -154,7 +154,6 @@
  "Italian · 25 min": "Italiana · 25 min",
  "Jessica": "Jessica",
  "Kid's portion": "Porzione bambino",
- "Know what's for dinner": "Sai già cosa c'è per cena",
  "Know what's for dinner all week. WisprFood plans your household's meals and prices them at your own supermarket, with one grocery list for the week.": "Sai cosa c'è per cena tutta la settimana. WisprFood pianifica i pasti della tua famiglia e ne calcola il prezzo nel tuo supermercato, con un'unica lista della spesa per la settimana.",
  "Kroger": "Kroger",
  "L": "L",
@@ -274,7 +273,6 @@
  "Take a photo of what's inside and get a dinner from what you already have.": "Scatta una foto di cosa c'è dentro e ottieni una cena con quello che hai già.",
  "Target": "Target",
  "Tell WisprFood who's eating and it plans around all of them, without cooking three different dinners.": "Di' a WisprFood chi mangia e pianifica per tutti, senza dover cucinare tre cene diverse.",
- "Tell WisprFood who's eating and where you shop. You get every meal for the days you cook, priced at your supermarket, plus one grocery list sorted by aisle. Setting it up takes about two minutes.": "Di' a WisprFood chi mangia e dove fai la spesa. Ricevi ogni pasto per i giorni in cui cucini, con i prezzi del tuo supermercato, più un'unica lista della spesa ordinata per reparto. La configurazione richiede circa due minuti.",
  "Tell WisprFood who's eating, where you shop and your budget. It plans every meal, prices it at your supermarket and writes one grocery list.": "Di' a WisprFood chi mangia, dove fai la spesa e il tuo budget. Pianifica ogni pasto, ne calcola il prezzo nel tuo supermercato e scrive un'unica lista della spesa.",
  "Tell us about your table": "Raccontaci chi siede alla tua tavola",
  "Tell us who's eating": "Dicci chi mangia",
@@ -346,7 +344,6 @@
  "Your week, planned in": "La tua settimana, pianificata in",
  "again.": "una volta per tutte.",
  "all cook-tested.": "tutte provate in cucina.",
- "all week.": "tutta la settimana.",
  "and the list updates on its own.": "e la lista si aggiorna da sola.",
  "answered.": "le nostre risposte.",
  "anything on sale at your shop this week is tagged.": "tutto ciò che è in offerta questa settimana nel tuo supermercato ha un'etichetta.",
@@ -367,5 +364,8 @@
  "three steps.": "tre passaggi.",
  "with whoever does the shopping.": "con chi fa la spesa.",
  "4.7 from our users": "4,7 secondo i nostri utenti",
- "What our users told us": "Cosa ci hanno detto i nostri utenti"
+ "What our users told us": "Cosa ci hanno detto i nostri utenti",
+ "Dinner all week,": "La cena di tutta la settimana,",
+ "priced at your shop.": "ai prezzi del tuo supermercato.",
+ "Say who's eating, what you want to spend and where you shop. You get a dinner for every day you cook, each priced at your supermarket, and one grocery list.": "Di' chi mangia, quanto vuoi spendere e dove fai la spesa. Ricevi una cena per ogni giorno in cui cucini, ciascuna con i prezzi del tuo supermercato, e un'unica lista della spesa."
 }
