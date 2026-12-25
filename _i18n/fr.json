@@ -39,7 +39,6 @@
  "30 min": "30 min",
  "35 min": "35 min",
  "4 stars": "4 étoiles",
- "4.7 from our testers": "4,7 selon nos testeurs",
  "45 min": "45 min",
  "470+ recipes, all cook-tested": "Plus de 470 recettes, toutes testées en cuisine",
  "5 stars": "5 étoiles",
@@ -314,7 +313,6 @@
  "Weekly meal planner · priced at your shop": "Planificateur de repas · aux prix de ton magasin",
  "Weekly recap": "Bilan de la semaine",
  "What changes": "Ce qui change",
- "What our testers told us": "Ce que nos testeurs nous ont dit",
  "What people": "Ce que disent",
  "What the same week costs at other shops": "Ce que coûte la même semaine ailleurs",
  "Where do the deals come from?": "D’où viennent les promos ?",
@@ -367,5 +365,7 @@
  "per year": "par an",
  "say.": "les gens.",
  "three steps.": "trois étapes.",
- "with whoever does the shopping.": "avec celui ou celle qui fait les courses."
+ "with whoever does the shopping.": "avec celui ou celle qui fait les courses.",
+ "4.7 from our users": "4,7 selon nos utilisateurs",
+ "What our users told us": "Ce que nos utilisateurs nous ont dit"
 }

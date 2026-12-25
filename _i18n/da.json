@@ -39,7 +39,6 @@
  "30 min": "30 min",
  "35 min": "35 min",
  "4 stars": "4 stjerner",
- "4.7 from our testers": "4,7 fra vores testere",
  "45 min": "45 min",
  "470+ recipes, all cook-tested": "Over 470 opskrifter, alle testet i køkkenet",
  "5 stars": "5 stjerner",
@@ -314,7 +313,6 @@
  "Weekly meal planner · priced at your shop": "Ugentlig madplan · med priser fra din butik",
  "Weekly recap": "Ugens opsummering",
  "What changes": "Hvad der ændrer sig",
- "What our testers told us": "Hvad vores testere sagde til os",
  "What people": "Hvad folk",
  "What the same week costs at other shops": "Hvad den samme uge koster i andre butikker",
  "Where do the deals come from?": "Hvor kommer tilbuddene fra?",
@@ -367,5 +365,7 @@
  "per year": "pr. år",
  "say.": "siger.",
  "three steps.": "tre trin.",
- "with whoever does the shopping.": "med den, der handler."
+ "with whoever does the shopping.": "med den, der handler.",
+ "4.7 from our users": "4,7 fra vores brugere",
+ "What our users told us": "Hvad vores brugere sagde til os"
 }
