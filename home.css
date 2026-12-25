@@ -860,21 +860,29 @@ h1 em, h2 em { font-family: 'Fraunces', Georgia, serif; font-style: italic; font
   .cs1 { left: 30.3%; top: 31%; } .cs2 { left: 43.5%; top: 5.5%; } .cs3 { left: 60%; top: 8%; } .cs4 { left: 65.3%; top: 27%; }
 }
 @media (prefers-reduced-motion: reduce) { .cs, .cl, .cl-tom img { animation: none; } .cs { transform: rotate(var(--r)); } }
-/* The example week under the clay hero: dark text on its white card (the hero's text is ivory),
-   and on desktop the seven dinners side by side across the page instead of a narrow list. */
+/* The example week under the clay hero: dark text on its white card (the hero's text is ivory).
+   On desktop the dinners slide by in a loop, like the recipes band (Sid, 25 Dec); hovering holds them. */
 .hero-clay .week-card { color: var(--deep); }
 @media (min-width: 900px) {
-  .hero-clay .week-card { max-width: none; width: 100%; padding: 22px 22px 18px; }
+  .hero-clay .week-card { max-width: none; width: 100%; padding: 22px 0 18px; }
   .hero-clay .week-card::before { display: none; }
-  .hero-clay .wc-head { padding: 0 2px 16px; }
+  .hero-clay .wc-head { padding: 0 24px 16px; }
   .hero-clay .wc-head b { font-size: 20px; }
-  .hero-clay .wc-band::before, .hero-clay .wc-band::after { display: none; }
-  .hero-clay .wc-list { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 14px; animation: none; transform: none; width: auto; }
-  .hero-clay .wc-list li[aria-hidden="true"] { display: none; }
-  .hero-clay .wc-list li { position: relative; flex-direction: column; align-items: stretch; gap: 9px; padding: 0; background: none !important; }
-  .hero-clay .wc-list img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 18px; order: -1; }
-  .hero-clay .wc-list .day { position: absolute; top: 9px; left: 9px; width: auto; padding: 3px 9px; border-radius: 999px; background: rgba(255, 255, 255, .94); color: var(--deep); font-size: 11px; }
-  .hero-clay .wc-list b { position: absolute; top: 9px; right: 9px; padding: 3px 9px; border-radius: 999px; background: var(--lime); font-size: 12.5px; }
-  .hero-clay .wc-list .dish { font-size: 14px; }
-  .hero-clay .wc-foot { margin-top: 16px; padding: 14px 2px 0; font-size: 14px; }
+  .hero-clay .wc-band::before, .hero-clay .wc-band::after { display: block; width: 56px; }
+  .hero-clay .wc-list { flex-direction: row; gap: 0; width: max-content; will-change: transform; transform: translate3d(0, 0, 0); backface-visibility: hidden; animation: band 46s linear infinite; }
+  .hero-clay .wc-list li[aria-hidden="true"] { display: flex; }
+  .hero-clay .wc-list li { position: relative; flex: 0 0 196px; margin-right: 16px; flex-direction: column; align-items: stretch; gap: 9px; padding: 0; background: none !important; animation: none !important; }
+  .hero-clay .wc-list img { width: 196px; height: 196px; border-radius: 20px; order: -1; }
+  .hero-clay .wc-list .day { position: absolute; top: 10px; left: 10px; width: auto; padding: 3px 9px; border-radius: 999px; background: rgba(255, 255, 255, .94); color: var(--deep); font-size: 11px; }
+  .hero-clay .wc-list b { position: absolute; top: 10px; right: 10px; padding: 3px 9px; border-radius: 999px; background: var(--lime); font-size: 13px; }
+  .hero-clay .wc-list .dish { font-size: 14.5px; }
+  .hero-clay .wc-foot { margin: 16px 24px 0; padding: 14px 0 0; font-size: 14px; }
+}
+@media (min-width: 900px) and (prefers-reduced-motion: reduce) { .hero-clay .wc-list { animation: none; } }
+/* Phones and tablets: the hero text centred under the scene (Sid, 25 Dec). */
+@media (max-width: 899px) {
+  .hero-clay .hero-copy { text-align: center; align-items: center; }
+  .hero-clay .lead { margin-left: auto; margin-right: auto; }
+  .hero-clay .cta-row { justify-content: center; }
+  .hero-clay .hero-copy .fine { text-align: center; }
 }
