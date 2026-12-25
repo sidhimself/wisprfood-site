@@ -787,14 +787,14 @@ h1 em, h2 em { font-family: 'Fraunces', Georgia, serif; font-style: italic; font
    Laid out like Clay's: a small clay scene in the middle of a wide empty set, the promise on the green table under it.
    images/clay/scene.webp is the set; the sun, leaf, tomato and a coin are cut-outs moved in steps (stop-motion feel);
    the country's shop logos bob around it. Everything is placed in % of the stage, so phones show the same scene, cropped at the sides. */
-.hero-clay { --sw: clamp(950px, 100vw, 1536px); position: relative; overflow: hidden; background: #1B412B; color: var(--ivory);
-  padding: calc(var(--sw) * .338) 0 48px; }
-.clay { position: absolute; inset: 0 0 auto 0; height: calc(var(--sw) * .5425); overflow: hidden; background: #1B412B; }
-.clay::before { content: ""; position: absolute; inset: 0 0 auto 0; height: calc(var(--sw) * .2488); background: #EFE8D6; }
+.hero-clay { --sw: clamp(950px, 100vw, 1536px); --off: 46px; position: relative; overflow: hidden; background: #1B412B; color: var(--ivory);
+  margin-top: calc(var(--top-h, 67px) * -1); padding: calc(var(--sw) * .338 + var(--off)) 0 48px; }
+.clay { position: absolute; inset: 0 0 auto 0; height: calc(var(--sw) * .5425 + var(--off)); overflow: hidden; background: #1B412B; }
+.clay::before { content: ""; position: absolute; inset: 0 0 auto 0; height: calc(var(--sw) * .2488 + var(--off)); background: #F0E7D6; }
 .clay::after { content: ""; position: absolute; inset: auto 0 0 0; height: 16%; background: linear-gradient(180deg, rgba(27, 65, 43, 0), #1B412B); }
-.clay-stage { position: absolute; left: 50%; top: calc(var(--sw) * -.02); width: var(--sw); aspect-ratio: 16 / 9; transform: translateX(-50%); }
-.clay-art { display: block; width: 100%; height: 100%; }
-@media (min-width: 1537px) { .clay-stage { -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); } }
+.clay-stage { position: absolute; left: 50%; top: calc(var(--off) - var(--sw) * .02); width: var(--sw); aspect-ratio: 16 / 9; transform: translateX(-50%); }
+.clay-art { display: block; width: 100%; height: 100%; -webkit-mask-image: linear-gradient(180deg, transparent 1%, #000 9%); mask-image: linear-gradient(180deg, transparent 1%, #000 9%); }
+@media (min-width: 1537px) { .clay-art { -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent), linear-gradient(180deg, transparent 1%, #000 9%); mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent), linear-gradient(180deg, transparent 1%, #000 9%); -webkit-mask-composite: source-in; mask-composite: intersect; } }
 .cl { position: absolute; display: block; height: auto; }
 .cl-sun { left: 32.94%; top: 8.68%; width: 6.64%; filter: drop-shadow(.18vw .26vw .2vw rgba(70, 60, 30, .28)); animation: cl-sun 6s steps(9) infinite alternate; }
 .cl-leaf { left: 52.86%; top: 21.06%; width: 5.34%; transform-origin: 6% 92%; animation: cl-leaf 2.6s steps(7) infinite alternate; }
@@ -854,7 +854,7 @@ h1 em, h2 em { font-family: 'Fraunces', Georgia, serif; font-style: italic; font
   .hero-clay .hero-copy .fine { grid-area: fine; }
 }
 @media (max-width: 700px) {
-  .hero-clay { padding-top: calc(var(--sw) * .345); }
+  .hero-clay { --off: 62px; padding-top: calc(var(--sw) * .345 + var(--off)); }
   .cs { width: 4.7%; }
   .cs5, .cs6, .cs7 { display: none; }
   .cs1 { left: 30.3%; top: 31%; } .cs2 { left: 43.5%; top: 5.5%; } .cs3 { left: 60%; top: 8%; } .cs4 { left: 65.3%; top: 27%; }
@@ -886,3 +886,7 @@ h1 em, h2 em { font-family: 'Fraunces', Georgia, serif; font-style: italic; font
   .hero-clay .cta-row { justify-content: center; }
   .hero-clay .hero-copy .fine { text-align: center; }
 }
+/* The header sits on the banner's wall with no bar of its own (Sid, 25 Dec: "homogene, not a separated section");
+   it gets its usual background back once the page is scrolled. Homepage only. */
+body:has(.hero-clay) .top { transition: background-color .25s, border-color .2s; }
+body:has(.hero-clay) .top:not(.scrolled) { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
