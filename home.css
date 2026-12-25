@@ -783,30 +783,60 @@ h1 em, h2 em { font-family: 'Fraunces', Georgia, serif; font-style: italic; font
   .split > div:not([class]) > .sub { margin-top: 16px; }
 }
 
-/* Clay banner hero (25 Dec 2026, Sid: "a banner like clay.com, adapted to WisprFood", with the shops "playing around").
-   Our own clay scene (images/hero-clay.webp), the country's shop logos bobbing over it, the promise on the green table. */
-.hero-clay { padding: 0 0 44px; background: #173D2B; color: var(--ivory); position: relative; }
-.clay { position: relative; overflow: hidden; }
-.clay picture { display: block; }
-.clay-art { display: block; width: 100%; height: auto; aspect-ratio: 16 / 7.4; object-fit: cover; object-position: center top; }
-.clay::after { content: ""; position: absolute; inset: auto 0 0 0; height: 24%; background: linear-gradient(180deg, rgba(23, 61, 43, 0), #173D2B); pointer-events: none; }
-.clay-shops { position: absolute; inset: 0; pointer-events: none; }
-.cs { position: absolute; width: clamp(44px, 5vw, 78px); aspect-ratio: 1; border-radius: 24%; background: #FFFDF8; display: grid; place-items: center;
-  box-shadow: 0 10px 22px rgba(18, 55, 42, .24), inset 0 2px 0 rgba(255, 255, 255, .8); animation: cs-bob 5s ease-in-out infinite; }
+/* Clay banner hero (25 Dec 2026, Sid: "a banner like clay.com, adapted to WisprFood", shops "playing around", the scene moving).
+   Laid out like Clay's: a small clay scene in the middle of a wide empty set, the promise on the green table under it.
+   images/clay/scene.webp is the set; the sun, leaf, tomato and a coin are cut-outs moved in steps (stop-motion feel);
+   the country's shop logos bob around it. Everything is placed in % of the stage, so phones show the same scene, cropped at the sides. */
+.hero-clay { --sw: clamp(950px, 100vw, 1536px); position: relative; overflow: hidden; background: #1B412B; color: var(--ivory);
+  padding: calc(var(--sw) * .338) 0 48px; }
+.clay { position: absolute; inset: 0 0 auto 0; height: calc(var(--sw) * .5425); overflow: hidden; background: #1B412B; }
+.clay::before { content: ""; position: absolute; inset: 0 0 auto 0; height: calc(var(--sw) * .2488); background: #EFE8D6; }
+.clay::after { content: ""; position: absolute; inset: auto 0 0 0; height: 16%; background: linear-gradient(180deg, rgba(27, 65, 43, 0), #1B412B); }
+.clay-stage { position: absolute; left: 50%; top: calc(var(--sw) * -.02); width: var(--sw); aspect-ratio: 16 / 9; transform: translateX(-50%); }
+.clay-art { display: block; width: 100%; height: 100%; }
+@media (min-width: 1537px) { .clay-stage { -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); } }
+.cl { position: absolute; display: block; height: auto; }
+.cl-sun { left: 32.94%; top: 8.68%; width: 6.64%; filter: drop-shadow(.18vw .26vw .2vw rgba(70, 60, 30, .28)); animation: cl-sun 6s steps(9) infinite alternate; }
+.cl-leaf { left: 52.86%; top: 21.06%; width: 5.34%; transform-origin: 6% 92%; animation: cl-leaf 2.6s steps(7) infinite alternate; }
+.cl-coin { left: 58.14%; top: 42.25%; width: 2.6%; opacity: 0; animation: cl-coin 8s linear infinite; }
+.cl-tom { left: 46.22%; top: 55.32%; width: 3.255%; animation: cl-roll 15s linear infinite; }
+.cl-tom img { display: block; width: 100%; height: auto; position: relative; animation: cl-spin 15s linear infinite; }
+.cl-tom::before { content: ""; position: absolute; left: 14%; right: -22%; bottom: -4%; height: 26%; border-radius: 50%; background: rgba(8, 28, 18, .5); filter: blur(3px); }
+@keyframes cl-sun { from { transform: translateY(0) scale(1); } to { transform: translateY(-7%) scale(1.05); } }
+@keyframes cl-leaf { from { transform: rotate(-5deg); } to { transform: rotate(8deg); } }
+@keyframes cl-roll {
+  0%, 8% { transform: translateX(0); animation-timing-function: steps(34); }
+  29% { transform: translateX(556%); } 37% { transform: translateX(556%); animation-timing-function: steps(60); }
+  68% { transform: translateX(-456%); } 76% { transform: translateX(-456%); animation-timing-function: steps(30); }
+  96%, 100% { transform: translateX(0); } }
+@keyframes cl-spin {
+  0%, 8% { transform: rotate(0); animation-timing-function: steps(34); }
+  29% { transform: rotate(725deg); } 37% { transform: rotate(725deg); animation-timing-function: steps(60); }
+  68% { transform: rotate(-595deg); } 76% { transform: rotate(-595deg); animation-timing-function: steps(30); }
+  96%, 100% { transform: rotate(0); } }
+@keyframes cl-coin {
+  0%, 55% { opacity: 0; transform: translate(0, 0); }
+  56% { opacity: 1; transform: translate(0, 0); animation-timing-function: steps(6); }
+  66% { opacity: 1; transform: translate(110%, -290%) rotate(-20deg); animation-timing-function: steps(6); }
+  76% { opacity: 1; transform: translate(242%, -85%) rotate(-50deg); }
+  77%, 100% { opacity: 0; transform: translate(242%, -85%); } }
+.cs { position: absolute; width: 4.3%; aspect-ratio: 1; border-radius: 24%; background: #FFFDF8; display: grid; place-items: center;
+  box-shadow: 0 .6vw 1.3vw rgba(18, 55, 42, .22), inset 0 2px 0 rgba(255, 255, 255, .8); animation: cs-bob 5s ease-in-out infinite; }
 .cs img { width: 72%; height: 72%; object-fit: contain; }
-.cs1 { left: 21%; top: 26%; --r: -6deg; animation-delay: -.2s; }
-.cs2 { left: 30%; top: 9%; --r: 5deg; animation-delay: -.9s; animation-duration: 5.6s; }
-.cs3 { left: 41%; top: 24%; --r: -4deg; animation-delay: -1.6s; }
-.cs4 { left: 56%; top: 8%; --r: 6deg; animation-delay: -.5s; animation-duration: 6.2s; }
-.cs5 { left: 64%; top: 34%; --r: -5deg; animation-delay: -2.3s; }
-.cs6 { left: 74%; top: 10%; --r: 4deg; animation-delay: -1.2s; animation-duration: 5.4s; }
-.cs7 { left: 85%; top: 31%; --r: -6deg; animation-delay: -2.9s; }
-@keyframes cs-bob { 0%, 100% { transform: translateY(0) rotate(var(--r)); } 50% { transform: translateY(-14px) rotate(calc(var(--r) * -1)); } }
-.hero-clay .hero-in { position: relative; margin-top: -3.4vw; gap: 40px; }
+.cs1 { left: 20.5%; top: 35%; --r: -6deg; animation-delay: -.2s; }
+.cs2 { left: 25.5%; top: 16%; --r: 5deg; animation-delay: -.9s; animation-duration: 5.6s; }
+.cs3 { left: 43.5%; top: 6.5%; --r: -4deg; animation-delay: -1.6s; }
+.cs4 { left: 59%; top: 6%; --r: 6deg; animation-delay: -.5s; animation-duration: 6.2s; }
+.cs5 { left: 65.5%; top: 20%; --r: -5deg; animation-delay: -2.3s; }
+.cs6 { left: 72.5%; top: 34%; --r: 4deg; animation-delay: -1.2s; animation-duration: 5.4s; }
+.cs7 { left: 76.5%; top: 13%; --r: -6deg; animation-delay: -2.9s; }
+@keyframes cs-bob { 0%, 100% { transform: translateY(0) rotate(var(--r)); } 50% { transform: translateY(-16%) rotate(calc(var(--r) * -1)); } }
+.hero-clay .hero-in { position: relative; gap: 40px; }
 .hero-clay .hero-copy { max-width: none; width: 100%; text-align: left; align-items: flex-start; }
 .hero-clay h1 { color: var(--ivory); margin-top: 16px; }
-.hero-clay h1 .meet { font-size: .3em; font-weight: 800; letter-spacing: .02em; color: var(--lime); margin-bottom: .5em; }
-.hero-clay h1 > span:not(.meet), .hero-clay h1 > em { font-size: 1em; }
+.hero-clay h1 > span { display: inline; font-size: 1em; }
+.hero-clay h1 > em { display: inline-block; font-size: 1em; }
+.hero-clay h1 .meet { display: block; font-size: .3em; font-weight: 800; letter-spacing: .02em; color: var(--lime); margin-bottom: .5em; }
 .hero-clay h1 em { color: var(--lime); }
 .hero-clay .lead { color: rgba(246, 241, 228, .86); margin: 18px 0 0; }
 .hero-clay .cta-row { justify-content: flex-start; margin-top: 22px; }
@@ -814,21 +844,19 @@ h1 em, h2 em { font-family: 'Fraunces', Georgia, serif; font-style: italic; font
 .hero-clay .hero-copy .fine { color: rgba(246, 241, 228, .62); text-align: left; }
 @media (min-width: 900px) {
   .hero-clay { padding-bottom: 72px; }
-  .hero-clay .hero-copy { display: grid; grid-template-columns: 1.25fr .75fr; column-gap: 56px; align-items: end;
-    grid-template-areas: "proof ." "h1 lead" "h1 cta" "h1 fine"; }
+  .hero-clay .hero-copy { display: grid; grid-template-columns: 1.3fr .7fr; column-gap: 56px; align-items: start;
+    grid-template-areas: "proof proof" "h1 lead" "h1 cta" "h1 fine"; grid-template-rows: auto auto auto 1fr; }
+  .hero-clay .lead { margin-top: 20px; }
   .hero-clay .proof { grid-area: proof; justify-self: start; }
-  .clay-art { aspect-ratio: 16 / 6.5; max-height: max(300px, 52vh); object-position: 50% 34%; }
-  .hero-clay .hero-in { margin-top: -18px; }
-  .clay::after { height: 12%; }
-  .hero-clay h1 { grid-area: h1; font-size: clamp(40px, 4.5vw, 66px); line-height: 1.03; margin-top: 12px; }
+  .hero-clay h1 { grid-area: h1; font-size: clamp(42px, 4.4vw, 66px); line-height: 1.04; margin-top: 14px; }
   .hero-clay .lead { grid-area: lead; font-size: 17px; }
   .hero-clay .cta-row { grid-area: cta; }
   .hero-clay .hero-copy .fine { grid-area: fine; }
 }
 @media (max-width: 700px) {
-  .clay-art { aspect-ratio: 1 / .92; object-position: 52% top; }
-  .hero-clay .hero-in { margin-top: -30px; }
-  .cs6, .cs7 { display: none; }
-  .cs1 { left: 6%; top: 30%; } .cs2 { left: 30%; top: 8%; } .cs3 { left: 56%; top: 28%; } .cs4 { left: 76%; top: 7%; } .cs5 { left: 80%; top: 40%; }
+  .hero-clay { padding-top: calc(var(--sw) * .345); }
+  .cs { width: 4.7%; }
+  .cs5, .cs6, .cs7 { display: none; }
+  .cs1 { left: 30.3%; top: 31%; } .cs2 { left: 43.5%; top: 5.5%; } .cs3 { left: 60%; top: 8%; } .cs4 { left: 65.3%; top: 27%; }
 }
-@media (prefers-reduced-motion: reduce) { .cs { animation: none; transform: rotate(var(--r)); } }
+@media (prefers-reduced-motion: reduce) { .cs, .cl, .cl-tom img { animation: none; } .cs { transform: rotate(var(--r)); } }
